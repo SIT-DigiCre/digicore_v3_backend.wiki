@@ -26,8 +26,8 @@
 
 ## GroupUser
 - id[UUID] (pk)
-- userid[UUID]
-- groupid[UUID]
+- user_id[UUID]
+- group_id[UUID]
 
 ## MembershipFee
 - id[UUID]
